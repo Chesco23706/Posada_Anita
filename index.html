@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hotel Posada Anita – Izamal, Yucatán</title>
+  <title>Posada Anita – Izamal, Yucatán</title>
 
   <!--
     Tipografías fieles al logo:
@@ -460,6 +460,68 @@
       .hero-title-anita  { font-size: 2.8rem; }
       .service-item { border-right: none; border-bottom: 1px solid var(--gold-dk); }
     }
+    /* ══════════════
+       UBICACIÓN / MAPA
+    ══════════════ */
+    #ubicacion {
+      background: var(--black-soft);
+      border-top: 1px solid var(--gold-dk);
+      border-bottom: 1px solid var(--gold-dk);
+      padding: 5rem 2rem;
+    }
+    .ubicacion-inner {
+      max-width: 1080px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 3rem; align-items: center;
+    }
+    .ubicacion-info { }
+    .ubicacion-info .section-eyebrow { color: var(--gold); }
+    .ubicacion-info .section-title   { color: var(--gold-lt); }
+    .ubicacion-info .section-sub     { color: rgba(245,234,214,.5); margin: .8rem 0 1.8rem; }
+
+    .ubicacion-detail {
+      display: flex; flex-direction: column; gap: .7rem;
+      margin-bottom: 1.8rem;
+    }
+    .ubicacion-detail-item {
+      display: flex; align-items: flex-start; gap: .7rem;
+      font-family: var(--font-body); font-size: .78rem;
+      letter-spacing: .08em; color: rgba(245,234,214,.6);
+    }
+    .ubicacion-detail-item .ico { font-size: 1rem; flex-shrink: 0; margin-top: .05rem; }
+
+    .btn-maps {
+      display: inline-flex; align-items: center; gap: .65rem;
+      padding: .82rem 2.2rem;
+      background: var(--gold);
+      color: var(--black);
+      font-family: var(--font-body); font-weight: 600;
+      font-size: .72rem; letter-spacing: .18em; text-transform: uppercase;
+      text-decoration: none;
+      transition: background .3s, transform .25s, box-shadow .25s;
+    }
+    .btn-maps:hover {
+      background: var(--gold-lt);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(0,0,0,.4);
+    }
+    .btn-maps svg { width: 17px; height: 17px; flex-shrink: 0; }
+
+    .map-frame {
+      border: 1px solid var(--gold-dk);
+      overflow: hidden;
+      height: 340px;
+    }
+    .map-frame iframe {
+      width: 100%; height: 100%; border: none; display: block;
+      filter: grayscale(.15) contrast(1.05);
+    }
+
+    @media (max-width: 780px) {
+      .ubicacion-inner { grid-template-columns: 1fr; }
+      .map-frame { height: 280px; }
+    }
+
   </style>
 </head>
 <body>
@@ -469,12 +531,13 @@
   <div class="nav-logo-wrap">
     <img src="logo.jpg" alt="Logo Posada Anita" class="nav-logo-img"/>
     <div class="nav-logo-text">
-      <div class="t1">Hotel Posada</div>
+      <div class="t1">Posada</div>
       <div class="t2">Anita</div>
     </div>
   </div>
   <ul class="nav-links">
     <li><a href="#habitaciones">Habitaciones</a></li>
+    <li><a href="#ubicacion">Ubicación</a></li>
     <li><a href="#contacto">Reservar</a></li>
     <li><a href="#contacto">Contacto</a></li>
   </ul>
@@ -504,7 +567,7 @@
       <div class="hero-rule-line"></div>
     </div>
     <p class="hero-eyebrow">Pueblo Mágico · Izamal, Yucatán</p>
-    <div class="hero-title-posada">Hotel Posada</div>
+    <div class="hero-title-posada">Posada</div>
     <div class="hero-title-anita">Anita</div>
     <p class="hero-addr">Calle 34 #312 x 31 y 33 · Centro · Izamal</p>
     <p class="hero-tagline">¡Un nuevo concepto del descanso!</p>
@@ -601,6 +664,42 @@
   </div>
 </section>
 
+<!-- ── UBICACIÓN ── -->
+<div id="ubicacion">
+  <div class="ubicacion-inner" style="grid-template-columns:1fr;max-width:680px;">
+
+    <div class="ubicacion-info">
+      <p class="section-eyebrow">Cómo Llegarnos</p>
+      <h2 class="section-title">Nuestra Ubicación</h2>
+      <p class="section-sub">
+        Estamos en el corazón de Izamal, el Pueblo Mágico conocido como
+        la Ciudad Amarilla, a pasos de los principales atractivos turísticos.
+      </p>
+      <div class="ubicacion-detail">
+        <div class="ubicacion-detail-item">
+          <span class="ico">📍</span>
+          Calle 34 #312 x 31 y 33, Centro<br>Izamal, Yucatán, México
+        </div>
+        <div class="ubicacion-detail-item">
+          <span class="ico">📞</span>
+          (52) 988 196 1134
+        </div>
+        <div class="ubicacion-detail-item">
+          <span class="ico">🕐</span>
+          Check-in: 2:00 pm &nbsp;·&nbsp; Check-out: 12:00 pm
+        </div>
+      </div>
+      <a href="https://maps.app.goo.gl/5cd6fzVi7yLNcdyY6" target="_blank" class="btn-maps">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+        </svg>
+        Ver en Google Maps
+      </a>
+    </div>
+
+  </div>
+</div>
+
 <!-- ── CONTACTO ── -->
 <div id="contacto">
   <div class="contact-inner">
@@ -623,7 +722,7 @@
         Reservar por WhatsApp
       </a>
       <!-- Cambia la URL por la de tu página de Facebook -->
-      <a href="https://www.facebook.com/PosadaAnitaIzamal"
+      <a href="https://www.facebook.com/profile.php?id=61558537311142"
          target="_blank" class="btn btn-fb">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
@@ -636,11 +735,11 @@
 
 <!-- ── FOOTER ── -->
 <footer>
-  <img src="/mnt/user-data/uploads/logo_de_posada_anita.jpg" alt="Logo Posada Anita" class="footer-logo-img"/>
-  <div class="footer-brand">Hotel Posada</div>
+  <img src="logo.jpg"Logo Posada Anita class="footer-logo-img"/>
+  <div class="footer-brand">Posada</div>
   <div class="footer-script">Anita</div>
   <p>Calle 34 #312 x 31 y 33, Centro · Izamal, Yucatán · Pueblo Mágico</p>
-  <p style="margin-top:.4rem">© 2025 Hotel Posada Anita · Todos los derechos reservados</p>
+  <p style="margin-top:.4rem">© 2025 Posada Anita · Todos los derechos reservados</p>
 </footer>
 
 <script>
