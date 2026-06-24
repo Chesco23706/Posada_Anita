@@ -172,6 +172,8 @@
     .footer-links a { color: rgba(255,253,248,.55); font-size: .73rem; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
     .footer-links a:hover { color: var(--gold-light); }
     .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 24px; color: rgba(255,253,248,.3); font-size: .7rem; }
+    .footer-bottom a { color: var(--gold-light); text-decoration: none; transition: color .25s; }
+    .footer-bottom a:hover { color: var(--cream); }
     .whatsapp-float { position: fixed; z-index: 80; right: 22px; bottom: 22px; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: white; box-shadow: 0 12px 35px rgba(0,0,0,.25); transition: transform .25s; }
     .whatsapp-float:hover { transform: scale(1.08); }
     .whatsapp-float svg { width: 27px; height: 27px; }
@@ -385,7 +387,10 @@
         <div class="footer-brand"><img src="logo.jpg" alt="Logo de Posada Anita"><div><strong>Posada</strong><span>Anita</span></div></div>
         <div class="footer-links"><a href="#nosotros">La posada</a><a href="#habitaciones">Habitaciones</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Reservaciones</a></div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> Posada Anita. Todos los derechos reservados.</span><span>Izamal, Yucatán · Pueblo Mágico</span></div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Posada Anita. Todos los derechos reservados.</span>
+        <span>Creado por <a href="https://github.com/Chesco23706" target="_blank" rel="noopener">@Chesco23706</a> · Izamal, Yucatán</span>
+      </div>
     </div>
   </footer>
 
